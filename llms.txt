@@ -1,0 +1,20 @@
+# Naji Sabha | ناجي عمار صبحة
+
+> Naji Sabha is a web developer and programming trainer from Anabta, Tulkarm, Palestine. This is his personal portfolio and public professional profile.
+
+ناجي عمار صبحة (Naji Sabha)، مطور ويب ومدرب برمجة من عنبتا، طولكرم، فلسطين. يعمل في تطوير الويب لدى شركة شغف للتسويق، ودرّب البرمجة في معهد جلاكسي ومركز واصل.
+
+## Profile
+
+- [Professional biography | النبذة المهنية](https://najisabha.github.io/#about): Background in Arabic and English.
+- [Education and experience | المؤهلات والخبرة](https://najisabha.github.io/#licence): Al-Quds Open University and programming training.
+- [Contact | التواصل](https://najisabha.github.io/#contact-info): Public contact details.
+- [GitHub](https://github.com/Najisabha): Public repositories maintained by Naji Sabha.
+
+## Projects
+
+- [Portfolio | معرض الأعمال](https://najisabha.github.io/#gallery): Browse projects by category.
+- [Front End](https://najisabha.github.io/Front_end.html): HTML, CSS, JavaScript, React, Next.js, and React Native.
+- [Back End](https://najisabha.github.io/back_end.html): PHP, Node.js, and Next.js projects.
+- [Full Stack](https://najisabha.github.io/Full_Stack_PHP.html): Laravel, React with Node.js, Next.js, and React Native projects.
+- [Other technologies | تقنيات أخرى](https://najisabha.github.io/other_projects.html): Technology links by project category.
