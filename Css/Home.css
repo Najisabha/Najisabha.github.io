@@ -133,7 +133,7 @@ nav.navbar.noTransparent {
 .hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url(../img/backgrounds/hero.jpg);
+  background-image: url(../img/backgrounds/hero.webp);
   background-size: cover;
   background-position: center;
   transform: scale(1.04);
@@ -276,17 +276,6 @@ nav.navbar.noTransparent {
   transform: translateY(-3px);
 }
 
-.reveal {
-  opacity: 0;
-  transform: translateY(22px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
-}
-
-.reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
 @keyframes heroZoom {
   from {
     transform: scale(1.02);
@@ -423,18 +412,12 @@ nav.navbar.noTransparent {
   height: var(--circle-size);
   margin: 0 auto;
   border-radius: 50%;
-  background: linear-gradient(160deg, #f7fbff, #e8f2fc);
+  background:
+    radial-gradient(circle closest-side, #f3f8ff calc(100% - 10px), transparent calc(100% - 9px)),
+    conic-gradient(#0575e6 var(--progress), #dbeafe 0);
   box-shadow:
     inset 0 0 0 1px rgba(5, 117, 230, 0.06),
     0 10px 24px rgba(5, 117, 230, 0.1);
-}
-
-.skillbox .circle canvas {
-  position: absolute;
-  inset: 0;
-  margin: auto;
-  display: block;
-  border-radius: 50%;
 }
 
 .skillbox .circle span {
@@ -442,7 +425,6 @@ nav.navbar.noTransparent {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -42%);
-  z-index: 2;
   direction: ltr;
   unicode-bidi: isolate;
   display: block;
@@ -548,14 +530,9 @@ nav.navbar.noTransparent {
   box-shadow: var(--shadow);
 }
 
-.gallery-card img,
 .gallery-cover {
   width: 100%;
   aspect-ratio: 16 / 11;
-  object-fit: cover;
-}
-
-.gallery-cover {
   display: grid;
   place-items: center;
   padding: 1rem;
@@ -565,6 +542,9 @@ nav.navbar.noTransparent {
   background: #334155;
 }
 
+.gallery-cover-front-end { background: #1e40af; }
+.gallery-cover-back-end { background: #9a3412; }
+.gallery-cover-full-stack { background: #9d174d; }
 .gallery-cover-react { background: #164e63; }
 .gallery-cover-next { background: #1e293b; }
 .gallery-cover-node { background: #166534; }

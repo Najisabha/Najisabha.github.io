@@ -1,40 +1,11 @@
-$(window).on("scroll", function () {
-  if ($(this).scrollTop() >= 80) {
-    $("#navbar").addClass("noTransparent");
-  } else {
-    $("#navbar").removeClass("noTransparent");
-  }
-});
+const navbar = document.getElementById("navbar");
 
-$(document).ready(function () {
-  const circleSize = window.innerWidth <= 575 ? 112 : 130;
+function updateNavbar() {
+  navbar.classList.toggle("noTransparent", window.scrollY >= 80);
+}
 
-  $(".circle")
-    .circleProgress({
-      startAngle: -Math.PI / 2,
-      size: circleSize,
-      thickness: 10,
-      lineCap: "round",
-      emptyFill: "rgba(5, 117, 230, 0.12)",
-      fill: {
-        gradient: ["#74b9ff", "#0575e6"],
-        gradientAngle: Math.PI / 4,
-      },
-      animation: { duration: 1400, easing: "circleProgressEasing" },
-    })
-    .on("circle-animation-progress", function (event, progress, stepValue) {
-      $(this)
-        .find("span")
-        .text(Math.round(stepValue * 100) + "%");
-    });
-
-  $(".reveal").each(function (index) {
-    const el = $(this);
-    setTimeout(function () {
-      el.addClass("is-visible");
-    }, 120 + index * 140);
-  });
-});
+window.addEventListener("scroll", updateNavbar, { passive: true });
+updateNavbar();
 
 const gallery = document.querySelector(".gallery-work");
 const galleryCards = gallery.querySelectorAll("[data-category]");
