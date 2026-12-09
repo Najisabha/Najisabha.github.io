@@ -514,3 +514,11 @@ a {
 .project-body .project-access {
   margin-top: 0.5rem;
 }
+
+.project-section-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1rem;
+  margin-top: 0.75rem;
+}

@@ -545,10 +545,6 @@ nav.navbar.noTransparent {
 .gallery-cover-front-end { background: #1e40af; }
 .gallery-cover-back-end { background: #9a3412; }
 .gallery-cover-full-stack { background: #9d174d; }
-.gallery-cover-react { background: #164e63; }
-.gallery-cover-next { background: #1e293b; }
-.gallery-cover-node { background: #166534; }
-.gallery-cover-mobile { background: #5b21b6; }
 
 .gallery-card-body {
   padding: 1.1rem 1.2rem 1.25rem;
@@ -561,6 +557,12 @@ nav.navbar.noTransparent {
   font-size: 1.1rem;
   font-weight: 800;
   margin-bottom: 0.2rem;
+}
+
+.gallery-card-body p {
+  margin: 0 0 0.4rem;
+  color: var(--muted);
+  font-size: 0.85rem;
 }
 
 .gallery-card-body span {
