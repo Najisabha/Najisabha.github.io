@@ -521,13 +521,15 @@ nav.navbar.noTransparent {
   background: var(--soft-blue);
 }
 
-.gallery-work input.item-type-2:checked ~ label.label-type-2,
-.gallery-work input.item-type-3:checked ~ label.label-type-3,
-.gallery-work input.item-type-4:checked ~ label.label-type-4,
-.gallery-work input.item-type-all:checked ~ label.label-type-all {
+.gallery-work input:checked + label {
   color: #fff;
   background: var(--accent);
   border-color: var(--accent);
+}
+
+.gallery-work input:focus-visible + label {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
 .gallery-card {
@@ -546,11 +548,27 @@ nav.navbar.noTransparent {
   box-shadow: var(--shadow);
 }
 
-.gallery-card img {
+.gallery-card img,
+.gallery-cover {
   width: 100%;
   aspect-ratio: 16 / 11;
   object-fit: cover;
 }
+
+.gallery-cover {
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  font-size: clamp(1.55rem, 3.25vw, 3rem);
+  font-weight: 800;
+  color: #fff;
+  background: #334155;
+}
+
+.gallery-cover-react { background: #164e63; }
+.gallery-cover-next { background: #1e293b; }
+.gallery-cover-node { background: #166534; }
+.gallery-cover-mobile { background: #5b21b6; }
 
 .gallery-card-body {
   padding: 1.1rem 1.2rem 1.25rem;
@@ -569,22 +587,6 @@ nav.navbar.noTransparent {
   color: var(--accent);
   font-weight: 600;
   font-size: 0.9rem;
-}
-
-.gallery-work input.item-type-2:checked ~ .items .item:not(.item-type-2),
-.gallery-work input.item-type-3:checked ~ .items .item:not(.item-type-3),
-.gallery-work input.item-type-4:checked ~ .items .item:not(.item-type-4) {
-  opacity: 0.35;
-  transform: scale(0.96);
-}
-
-.item {
-  transition: opacity 0.35s ease, transform 0.35s ease;
-}
-
-.disable {
-  pointer-events: none;
-  opacity: 0.3;
 }
 
 /* ========== TESTIMONIALS ========== */

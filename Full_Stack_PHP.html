@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
   <head>
     <meta charset="UTF-8" />
@@ -40,7 +40,8 @@
             <li><a href="index.html"><i class="fa-solid fa-house"></i> الرئيسية</a></li>
             <li><a href="Front_end.html">Front End</a></li>
             <li><a href="back_end.html">Back End</a></li>
-            <li><a class="active" href="Full_Stack_PHP.html">Full Stack</a></li>
+            <li><a class="active" href="Full_Stack_PHP.html">Laravel</a></li>
+            <li><a href="other_projects.html">تقنيات أخرى</a></li>
           </ul>
         </div>
       </div>
@@ -50,7 +51,7 @@
       <div class="container">
         <div class="hero-card">
           <div class="eyebrow"><i class="fa-brands fa-laravel"></i> PHP &amp; Laravel</div>
-          <h1>مشاريع Full Stack PHP</h1>
+          <h1>مشاريع PHP وLaravel</h1>
           <p>
             تطوير تطبيقات ويب متكاملة تجمع بين واجهة مستخدم حديثة ومنطق خلفي قوي
             باستخدام PHP وLaravel وMySQL من الفكرة حتى الإطلاق.
@@ -64,71 +65,104 @@
             <span>JavaScript</span>
           </div>
           <div class="hero-actions">
-            <a class="btn-main" href="#stack"><i class="fa-solid fa-cubes"></i> مكوّنات الـ Stack</a>
+            <a class="btn-main" href="#projects"><i class="fa-solid fa-cubes"></i> تصفح المشاريع</a>
             <a class="btn-ghost" href="index.html#contact-info"><i class="fa-solid fa-handshake"></i> ابدأ مشروعك</a>
           </div>
         </div>
       </div>
     </header>
 
-    <main class="projects-section" id="stack">
+    <main class="projects-section" id="projects">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>مسار التطوير المتكامل</h2>
-            <p>من تصميم الواجهة إلى قاعدة البيانات في مشروع واحد</p>
+        <section class="project-group" id="laravel" aria-labelledby="laravel-title">
+          <div class="section-head">
+            <div>
+              <h2 id="laravel-title">PHP وLaravel</h2>
+              <p>تطبيقات ويب متكاملة باستخدام Laravel</p>
+            </div>
+            <span class="project-count">4 مشروع</span>
           </div>
-        </div>
+          <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-body">
+              <h3><bdi>electropalestine.com</bdi></h3>
+              <div class="project-meta"><span dir="ltr">Laravel</span><span dir="ltr">PHP</span><span dir="ltr">Blade</span></div>
+              <div class="project-actions">
+                <a class="project-link" href="https://electropalestine.com/">عرض المشروع</a>
+                <a class="project-link project-link-secondary" href="https://github.com/Najisabha/electropalestine.com">المستودع على GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-body">
+              <h3><bdi>linktree</bdi></h3>
+              <div class="project-meta"><span dir="ltr">Laravel</span><span dir="ltr">PHP</span><span dir="ltr">Blade</span><span dir="ltr">Tailwind CSS</span></div>
+              <div class="project-actions">
+                <a class="project-link" href="https://github.com/Najisabha/linktree">المستودع على GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-body">
+              <h3><bdi>Language-cards</bdi></h3>
+              <div class="project-meta"><span dir="ltr">Laravel</span><span dir="ltr">PHP</span><span dir="ltr">Blade</span><span dir="ltr">Vite</span></div>
+              <div class="project-actions">
+                <p class="project-access">المستودع خاص</p>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-body">
+              <h3><bdi>outside-the-subject</bdi></h3>
+              <div class="project-meta"><span dir="ltr">Laravel</span><span dir="ltr">PHP</span><span dir="ltr">Blade</span></div>
+              <div class="project-actions">
+                <p class="project-access">المستودع خاص</p>
+              </div>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="project-group" id="stack">
+          <div class="section-head">
+            <div>
+              <h2>مسار التطوير المتكامل</h2>
+              <p>من تصميم الواجهة إلى قاعدة البيانات في مشروع واحد</p>
+            </div>
+          </div>
 
-        <div class="skills-panel">
-          <div class="skill-box">
-            <i class="fa-solid fa-palette"></i>
-            <h4>الواجهة الأمامية</h4>
-            <p>واجهات متجاوبة بـ HTML و CSS و JavaScript مع تجربة استخدام سلسة.</p>
+          <div class="skills-panel">
+            <div class="skill-box">
+              <i class="fa-solid fa-palette"></i>
+              <h4>الواجهة الأمامية</h4>
+              <p>واجهات متجاوبة بـ HTML و CSS و JavaScript مع تجربة استخدام سلسة.</p>
+            </div>
+            <div class="skill-box">
+              <i class="fa-brands fa-laravel"></i>
+              <h4>Laravel Framework</h4>
+              <p>بناء أنظمة منظمة: توجيه، Controllers، Models، وBlade Templates.</p>
+            </div>
+            <div class="skill-box">
+              <i class="fa-solid fa-database"></i>
+              <h4>قواعد البيانات</h4>
+              <p>نمذجة البيانات، Migrations، والعلاقات داخل تطبيقات حقيقية.</p>
+            </div>
+            <div class="skill-box">
+              <i class="fa-solid fa-user-lock"></i>
+              <h4>لوحة تحكم وصلاحيات</h4>
+              <p>أنظمة دخول، أدوار مستخدمين، وإدارة المحتوى من لوحة تحكم.</p>
+            </div>
+            <div class="skill-box">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <h4>أنظمة أعمال</h4>
+              <p>متاجر، حجوزات، ولوحات إدارة تربط العميل بالعمليات الداخلية.</p>
+            </div>
+            <div class="skill-box">
+              <i class="fa-solid fa-cloud-arrow-up"></i>
+              <h4>النشر والصيانة</h4>
+              <p>رفع المشروع، ضبط البيئة، ومتابعة التحسينات بعد الإطلاق.</p>
+            </div>
           </div>
-          <div class="skill-box">
-            <i class="fa-brands fa-laravel"></i>
-            <h4>Laravel Framework</h4>
-            <p>بناء أنظمة منظمة: توجيه، Controllers، Models، وBlade Templates.</p>
-          </div>
-          <div class="skill-box">
-            <i class="fa-solid fa-database"></i>
-            <h4>قواعد البيانات</h4>
-            <p>نمذجة البيانات، Migrations، والعلاقات داخل تطبيقات حقيقية.</p>
-          </div>
-          <div class="skill-box">
-            <i class="fa-solid fa-user-lock"></i>
-            <h4>لوحة تحكم وصلاحيات</h4>
-            <p>أنظمة دخول، أدوار مستخدمين، وإدارة المحتوى من لوحة تحكم.</p>
-          </div>
-          <div class="skill-box">
-            <i class="fa-solid fa-cart-shopping"></i>
-            <h4>أنظمة أعمال</h4>
-            <p>متاجر، حجوزات، ولوحات إدارة تربط العميل بالعمليات الداخلية.</p>
-          </div>
-          <div class="skill-box">
-            <i class="fa-solid fa-cloud-arrow-up"></i>
-            <h4>النشر والصيانة</h4>
-            <p>رفع المشروع، ضبط البيئة، ومتابعة التحسينات بعد الإطلاق.</p>
-          </div>
-        </div>
-
-        <div class="empty-state mt-5">
-          <div class="icon-wrap"><i class="fa-solid fa-code-branch"></i></div>
-          <h3>عروض المشاريع قيد الإضافة</h3>
-          <p>
-            سيتم نشر دراسات حالة لمشاريع Full Stack (PHP / Laravel) هنا قريباً،
-            مع لقطات شاشة وشرح التقنيات المستخدمة في كل مشروع.
-          </p>
-          <div class="hero-actions justify-content-center">
-            <a class="btn-main" href="Front_end.html" style="background: var(--blue); color: #fff;">
-              <i class="fa-solid fa-desktop"></i> شاهد Front End
-            </a>
-            <a class="btn-ghost" href="back_end.html" style="border-color: var(--blue); color: var(--blue);">
-              <i class="fa-solid fa-server"></i> صفحة Back End
-            </a>
-          </div>
-        </div>
+        </section>
       </div>
     </main>
 

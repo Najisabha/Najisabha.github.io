@@ -36,31 +36,22 @@ $(document).ready(function () {
   });
 });
 
-const radios = document.querySelectorAll(".gallery-work input[type='radio']");
-const items = document.querySelectorAll(".items .item");
+const gallery = document.querySelector(".gallery-work");
+const galleryCards = gallery.querySelectorAll("[data-category]");
 
-function filterGallery(radioId) {
-  items.forEach(function (item) {
-    item.classList.add("disable");
-  });
-
-  if (radioId === "item-type-all") {
-    items.forEach(function (item) {
-      item.classList.remove("disable");
-    });
-    return;
-  }
-
-  document.querySelectorAll(".items ." + radioId).forEach(function (item) {
-    item.classList.remove("disable");
+function filterGallery(category) {
+  galleryCards.forEach(function (card) {
+    card.hidden = category !== "all" && card.dataset.category !== category;
   });
 }
 
-radios.forEach(function (radio) {
-  radio.addEventListener("change", function () {
-    filterGallery(radio.id);
-  });
+gallery.addEventListener("change", function (event) {
+  if (event.target.name === "gallery-category") {
+    filterGallery(event.target.value);
+  }
 });
+
+filterGallery(gallery.querySelector("input:checked").value);
 
 document.getElementById("year").textContent = new Date().getFullYear();
 

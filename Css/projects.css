@@ -493,3 +493,24 @@ a {
     align-items: flex-start;
   }
 }
+
+.project-group {
+  scroll-margin-top: 7rem;
+}
+
+.project-group + .project-group {
+  margin-top: 3rem;
+}
+
+.project-actions {
+  margin-top: auto;
+}
+
+.project-link-secondary {
+  background: var(--blue-soft);
+  color: var(--blue-dark);
+}
+
+.project-body .project-access {
+  margin-top: 0.5rem;
+}

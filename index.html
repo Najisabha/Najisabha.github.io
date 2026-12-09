@@ -270,43 +270,98 @@
           <div class="section-head text-center">
             <span class="section-eyebrow">المعرض</span>
             <h2>الأعمال السابقة</h2>
-            <p>استعرض المشاريع حسب التخصص</p>
+            <p>39 مشروعًا على GitHub، مصنّفة حسب التقنية</p>
           </div>
-          <div class="gallery-work text-center">
-            <input type="radio" name="radio-set-1" id="item-type-all" class="item-type-all d-none" checked />
-            <label for="item-type-all" class="label-type-all">الكل</label>
-            <input type="radio" name="radio-set-1" id="item-type-2" class="item-type-2 d-none" />
-            <label for="item-type-2" class="label-type-2">Front End</label>
-            <input type="radio" name="radio-set-1" id="item-type-3" class="item-type-3 d-none" />
-            <label for="item-type-3" class="label-type-3">Back End</label>
-            <input type="radio" name="radio-set-1" id="item-type-4" class="item-type-4 d-none" />
-            <label for="item-type-4" class="label-type-4">Full Stack</label>
+          <div class="gallery-work text-center" role="group" aria-label="تصفية تصنيفات المشاريع">
+            <input type="radio" name="gallery-category" id="gallery-all" class="visually-hidden" value="all" checked />
+            <label for="gallery-all">الكل</label>
+            <input type="radio" name="gallery-category" id="gallery-front" class="visually-hidden" value="front" />
+            <label for="gallery-front">Front End</label>
+            <input type="radio" name="gallery-category" id="gallery-php" class="visually-hidden" value="php" />
+            <label for="gallery-php">PHP وBack End</label>
+            <input type="radio" name="gallery-category" id="gallery-laravel" class="visually-hidden" value="laravel" />
+            <label for="gallery-laravel">PHP وLaravel</label>
+            <input type="radio" name="gallery-category" id="gallery-react" class="visually-hidden" value="react" />
+            <label for="gallery-react">React</label>
+            <input type="radio" name="gallery-category" id="gallery-next" class="visually-hidden" value="next" />
+            <label for="gallery-next">Next.js</label>
+            <input type="radio" name="gallery-category" id="gallery-node" class="visually-hidden" value="node" />
+            <label for="gallery-node">React وNode.js</label>
+            <input type="radio" name="gallery-category" id="gallery-mobile" class="visually-hidden" value="mobile" />
+            <label for="gallery-mobile">React Native</label>
+            <input type="radio" name="gallery-category" id="gallery-other" class="visually-hidden" value="other" />
+            <label for="gallery-other">مشاريع أخرى</label>
 
             <div class="row items g-4 justify-content-center mt-2">
-              <div class="col-md-4 col-sm-6 item item-type-2">
+              <div class="col-md-4 col-sm-6 item" data-category="front">
                 <a href="Front_end.html" class="gallery-card">
-                  <img src="img/gallery/category-front-end.png" alt="مشاريع Front End" />
+                  <img src="img/gallery/category-front-end.png" alt="" loading="lazy" />
                   <div class="gallery-card-body">
                     <strong>Front End</strong>
-                    <span>تصفح المشاريع</span>
+                    <span>18 مشروع</span>
                   </div>
                 </a>
               </div>
-              <div class="col-md-4 col-sm-6 item item-type-3">
+              <div class="col-md-4 col-sm-6 item" data-category="php">
                 <a href="back_end.html" class="gallery-card">
-                  <img src="img/gallery/category-back-end.png" alt="مشاريع Back End" />
+                  <img src="img/gallery/category-back-end.png" alt="" loading="lazy" />
                   <div class="gallery-card-body">
-                    <strong>Back End</strong>
-                    <span>تصفح المشاريع</span>
+                    <strong>PHP وBack End</strong>
+                    <span>3 مشروع</span>
                   </div>
                 </a>
               </div>
-              <div class="col-md-4 col-sm-6 item item-type-4">
+              <div class="col-md-4 col-sm-6 item" data-category="laravel">
                 <a href="Full_Stack_PHP.html" class="gallery-card">
-                  <img src="img/gallery/category-full-stack.png" alt="مشاريع Full Stack PHP Laravel" />
+                  <img src="img/gallery/category-full-stack.png" alt="" loading="lazy" />
                   <div class="gallery-card-body">
-                    <strong>Full Stack PHP</strong>
-                    <span>تصفح المشاريع</span>
+                    <strong>PHP وLaravel</strong>
+                    <span>4 مشروع</span>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-4 col-sm-6 item" data-category="react">
+                <a href="other_projects.html#react" class="gallery-card">
+                  <div class="gallery-cover gallery-cover-react" aria-hidden="true" dir="auto">React</div>
+                  <div class="gallery-card-body">
+                    <strong>React</strong>
+                    <span>4 مشروع</span>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-4 col-sm-6 item" data-category="next">
+                <a href="other_projects.html#next" class="gallery-card">
+                  <div class="gallery-cover gallery-cover-next" aria-hidden="true" dir="auto">Next.js</div>
+                  <div class="gallery-card-body">
+                    <strong>Next.js</strong>
+                    <span>3 مشروع</span>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-4 col-sm-6 item" data-category="node">
+                <a href="other_projects.html#node" class="gallery-card">
+                  <div class="gallery-cover gallery-cover-node" aria-hidden="true" dir="auto">Node.js</div>
+                  <div class="gallery-card-body">
+                    <strong>React وNode.js</strong>
+                    <span>4 مشروع</span>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-4 col-sm-6 item" data-category="mobile">
+                <a href="other_projects.html#mobile" class="gallery-card">
+                  <div class="gallery-cover gallery-cover-mobile" aria-hidden="true" dir="auto">React Native</div>
+                  <div class="gallery-card-body">
+                    <strong>React Native</strong>
+                    <span>2 مشروع</span>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-4 col-sm-6 item" data-category="other">
+                <a href="other_projects.html#other" class="gallery-card">
+                  <div class="gallery-cover gallery-cover-other" aria-hidden="true" dir="auto">مشاريع أخرى</div>
+                  <div class="gallery-card-body">
+                    <strong>مشاريع أخرى</strong>
+                    <span>1 مشروع</span>
                   </div>
                 </a>
               </div>

@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
   <head>
     <meta charset="UTF-8" />
@@ -40,7 +40,8 @@
             <li><a href="index.html"><i class="fa-solid fa-house"></i> الرئيسية</a></li>
             <li><a href="Front_end.html">Front End</a></li>
             <li><a class="active" href="back_end.html">Back End</a></li>
-            <li><a href="Full_Stack_PHP.html">Full Stack</a></li>
+            <li><a href="Full_Stack_PHP.html">Laravel</a></li>
+            <li><a href="other_projects.html">تقنيات أخرى</a></li>
           </ul>
         </div>
       </div>
@@ -50,7 +51,7 @@
       <div class="container">
         <div class="hero-card">
           <div class="eyebrow"><i class="fa-solid fa-server"></i> الخوادم وقواعد البيانات</div>
-          <h1>مشاريع Back End</h1>
+          <h1>مشاريع PHP وBack End</h1>
           <p>
             أعمل على بناء المنطق الخلفي للأنظمة: قواعد البيانات، واجهات البرمجة
             APIs، والمصادقة، مع اهتمام بالأمان والأداء وقابلية التوسع.
@@ -64,71 +65,94 @@
             <span>Python</span>
           </div>
           <div class="hero-actions">
-            <a class="btn-main" href="#skills"><i class="fa-solid fa-layer-group"></i> المهارات الخلفية</a>
+            <a class="btn-main" href="#projects"><i class="fa-solid fa-layer-group"></i> تصفح المشاريع</a>
             <a class="btn-ghost" href="index.html#contact-info"><i class="fa-solid fa-envelope"></i> اطلب مشروعاً</a>
           </div>
         </div>
       </div>
     </header>
 
-    <main class="projects-section" id="skills">
+    <main class="projects-section" id="projects">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>ماذا أقدّم في الـ Back End؟</h2>
-            <p>خدمات خلفية جاهزة للربط مع أي واجهة أمامية</p>
+        <section class="project-group" id="php" aria-labelledby="php-title">
+          <div class="section-head">
+            <div>
+              <h2 id="php-title">PHP وBack End</h2>
+              <p>مشاريع وتمارين PHP وقواعد البيانات</p>
+            </div>
+            <span class="project-count">3 مشروع</span>
           </div>
-        </div>
+          <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-body">
+              <h3><bdi>Altazaj</bdi></h3>
+              <div class="project-meta"><span dir="ltr">PHP</span><span dir="ltr">SQL</span></div>
+              <div class="project-actions">
+                <a class="project-link" href="https://github.com/Najisabha/Altazaj">المستودع على GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-body">
+              <h3><bdi>AL_Qasabh_Database</bdi></h3>
+              <div class="project-meta"><span dir="ltr">PHP</span><span dir="ltr">CSS</span></div>
+              <div class="project-actions">
+                <a class="project-link" href="https://github.com/Najisabha/AL_Qasabh_Database">المستودع على GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-body">
+              <h3><bdi>Web12</bdi></h3>
+              <div class="project-meta"><span dir="ltr">PHP</span></div>
+              <div class="project-actions">
+                <a class="project-link" href="https://github.com/Najisabha/Web12">المستودع على GitHub</a>
+              </div>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="project-group" id="skills">
+          <div class="section-head">
+            <div>
+              <h2>ماذا أقدّم في الـ Back End؟</h2>
+              <p>خدمات خلفية جاهزة للربط مع أي واجهة أمامية</p>
+            </div>
+          </div>
 
-        <div class="skills-panel">
-          <div class="skill-box">
-            <i class="fa-solid fa-database"></i>
-            <h4>قواعد البيانات</h4>
-            <p>تصميم جداول MySQL، علاقات البيانات، واستعلامات فعّالة وآمنة.</p>
+          <div class="skills-panel">
+            <div class="skill-box">
+              <i class="fa-solid fa-database"></i>
+              <h4>قواعد البيانات</h4>
+              <p>تصميم جداول MySQL، علاقات البيانات، واستعلامات فعّالة وآمنة.</p>
+            </div>
+            <div class="skill-box">
+              <i class="fa-solid fa-code"></i>
+              <h4>واجهات برمجية</h4>
+              <p>بناء REST APIs منظمة للتواصل بين الواجهة الأمامية والخادم.</p>
+            </div>
+            <div class="skill-box">
+              <i class="fa-solid fa-shield-halved"></i>
+              <h4>الأمان والمصادقة</h4>
+              <p>تسجيل دخول، جلسات، وحماية من الثغرات الشائعة في تطبيقات الويب.</p>
+            </div>
+            <div class="skill-box">
+              <i class="fa-brands fa-php"></i>
+              <h4>PHP Backend</h4>
+              <p>منطق أعمال، معالجة الطلبات، والتكامل مع قواعد البيانات والملفات.</p>
+            </div>
+            <div class="skill-box">
+              <i class="fa-solid fa-gears"></i>
+              <h4>هيكلة النظام</h4>
+              <p>تنظيم الكود بطريقة واضحة تسهّل الصيانة وإضافة ميزات جديدة.</p>
+            </div>
+            <div class="skill-box">
+              <i class="fa-solid fa-plug"></i>
+              <h4>التكامل</h4>
+              <p>ربط الخدمات الخارجية والنماذج ولوحات التحكم بالأنظمة الخلفية.</p>
+            </div>
           </div>
-          <div class="skill-box">
-            <i class="fa-solid fa-code"></i>
-            <h4>واجهات برمجية</h4>
-            <p>بناء REST APIs منظمة للتواصل بين الواجهة الأمامية والخادم.</p>
-          </div>
-          <div class="skill-box">
-            <i class="fa-solid fa-shield-halved"></i>
-            <h4>الأمان والمصادقة</h4>
-            <p>تسجيل دخول، جلسات، وحماية من الثغرات الشائعة في تطبيقات الويب.</p>
-          </div>
-          <div class="skill-box">
-            <i class="fa-brands fa-php"></i>
-            <h4>PHP Backend</h4>
-            <p>منطق أعمال، معالجة الطلبات، والتكامل مع قواعد البيانات والملفات.</p>
-          </div>
-          <div class="skill-box">
-            <i class="fa-solid fa-gears"></i>
-            <h4>هيكلة النظام</h4>
-            <p>تنظيم الكود بطريقة واضحة تسهّل الصيانة وإضافة ميزات جديدة.</p>
-          </div>
-          <div class="skill-box">
-            <i class="fa-solid fa-plug"></i>
-            <h4>التكامل</h4>
-            <p>ربط الخدمات الخارجية والنماذج ولوحات التحكم بالأنظمة الخلفية.</p>
-          </div>
-        </div>
-
-        <div class="empty-state mt-5">
-          <div class="icon-wrap"><i class="fa-solid fa-rocket"></i></div>
-          <h3>معرض المشاريع قريباً</h3>
-          <p>
-            أعمل حالياً على تجهيز عروض مشاريع الـ Back End مع تفاصيل التنفيذ.
-            يمكنك الاطلاع على مشاريع الواجهات أو التواصل مباشرة لبحث احتياجك.
-          </p>
-          <div class="hero-actions justify-content-center">
-            <a class="btn-main" href="Front_end.html" style="background: var(--blue); color: #fff;">
-              <i class="fa-solid fa-desktop"></i> مشاريع Front End
-            </a>
-            <a class="btn-ghost" href="index.html#contact-info" style="border-color: var(--blue); color: var(--blue);">
-              <i class="fa-solid fa-paper-plane"></i> تواصل معي
-            </a>
-          </div>
-        </div>
+        </section>
       </div>
     </main>
 
