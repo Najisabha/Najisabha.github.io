@@ -22,7 +22,6 @@ html {
 }
 
 body {
-  direction: rtl;
   font-family: "Cairo", sans-serif;
   background:
     radial-gradient(circle at 12% 8%, rgba(5, 117, 230, 0.12), transparent 36%),

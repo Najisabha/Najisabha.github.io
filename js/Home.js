@@ -37,9 +37,14 @@ document.getElementById("contact-form").addEventListener("submit", function (eve
     return;
   }
 
-  const subject = encodeURIComponent("رسالة من موقع ناجي صبحة — " + name);
+  const isEnglish = document.documentElement.lang === "en";
+  const subject = encodeURIComponent(
+    (isEnglish ? "Message from Naji Sabha’s website" : "رسالة من موقع ناجي صبحة") + " — " + name
+  );
   const body = encodeURIComponent(
-    "الاسم: " + name + "\nالبريد: " + email + "\n\nالرسالة:\n" + message
+    isEnglish
+      ? `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`
+      : `الاسم: ${name}\nالبريد: ${email}\n\nالرسالة:\n${message}`
   );
 
   window.location.href =

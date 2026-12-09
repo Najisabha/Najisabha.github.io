@@ -22,7 +22,6 @@ html {
 }
 
 body {
-  direction: rtl;
   font-family: "Cairo", sans-serif;
   color: var(--ink);
   background: var(--bg);
@@ -105,7 +104,7 @@ nav.navbar .nav-link.active {
 nav.navbar .nav-link.nav-cta {
   background: var(--accent);
   color: #fff !important;
-  margin-right: 0.35rem;
+  margin-inline-start: 0.35rem;
 }
 
 nav.navbar .nav-link.nav-cta:hover {
@@ -548,7 +547,7 @@ nav.navbar.noTransparent {
 
 .gallery-card-body {
   padding: 1.1rem 1.2rem 1.25rem;
-  text-align: right;
+  text-align: start;
 }
 
 .gallery-card-body strong {
@@ -790,7 +789,8 @@ nav.navbar.noTransparent {
 
   .timeline::before,
   .timeline li::before {
-    right: 10px;
+    right: auto;
+    inset-inline-start: 10px;
     transform: none;
   }
 
@@ -798,8 +798,7 @@ nav.navbar.noTransparent {
   .timeline li:nth-child(odd) .timebox,
   .timeline li:nth-child(even) .timebox {
     width: calc(100% - 36px);
-    margin-right: 36px;
-    margin-left: 0;
+    margin-inline: 36px 0;
   }
 
   .contacts .carousel-control-prev,

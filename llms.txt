@@ -6,7 +6,8 @@
 
 ## Profile
 
-- [Professional biography | النبذة المهنية](https://najisabha.github.io/#about): Background in Arabic and English.
+- [Arabic profile | الملف العربي](https://najisabha.github.io/): Professional background, qualifications, and portfolio in Arabic.
+- [English profile](https://najisabha.github.io/en/): Professional background, qualifications, and portfolio in English.
 - [Education and experience | المؤهلات والخبرة](https://najisabha.github.io/#licence): Al-Quds Open University and programming training.
 - [Contact | التواصل](https://najisabha.github.io/#contact-info): Public contact details.
 - [GitHub](https://github.com/Najisabha): Public repositories maintained by Naji Sabha.
