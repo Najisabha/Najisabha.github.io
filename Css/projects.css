@@ -93,6 +93,22 @@ a {
   color: #fff;
 }
 
+.project-nav .nav-links a.language-switch {
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--blue);
+}
+
+.project-nav .nav-links a.language-switch i {
+  width: 1.55rem;
+  height: 1.55rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--blue-soft);
+  font-size: 0.88rem;
+}
+
 /* ========== HERO ========== */
 .page-hero {
   padding: 4.5rem 0 3rem;

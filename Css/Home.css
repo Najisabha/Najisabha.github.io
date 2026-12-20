@@ -112,6 +112,25 @@ nav.navbar .nav-link.nav-cta:hover {
   color: #fff !important;
 }
 
+nav.navbar .nav-link.language-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.78);
+  color: var(--accent);
+}
+
+nav.navbar .nav-link.language-switch i {
+  width: 1.65rem;
+  height: 1.65rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--soft-blue);
+  font-size: 0.9rem;
+}
+
 nav.navbar.noTransparent {
   background: rgba(255, 255, 255, 0.9);
   backdrop-filter: blur(14px);
