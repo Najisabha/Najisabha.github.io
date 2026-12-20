@@ -3,61 +3,31 @@
   <url>
     <loc>https://najisabha.github.io/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://najisabha.github.io/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://najisabha.github.io/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://najisabha.github.io/" />
-  </url>
-  <url>
-    <loc>https://najisabha.github.io/en/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://najisabha.github.io/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://najisabha.github.io/en/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://najisabha.github.io/?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://najisabha.github.io/" />
   </url>
   <url>
     <loc>https://najisabha.github.io/Front_end.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://najisabha.github.io/Front_end.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://najisabha.github.io/en/Front_end.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://najisabha.github.io/Front_end.html" />
-  </url>
-  <url>
-    <loc>https://najisabha.github.io/en/Front_end.html</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://najisabha.github.io/Front_end.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://najisabha.github.io/en/Front_end.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://najisabha.github.io/Front_end.html?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://najisabha.github.io/Front_end.html" />
   </url>
   <url>
     <loc>https://najisabha.github.io/back_end.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://najisabha.github.io/back_end.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://najisabha.github.io/en/back_end.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://najisabha.github.io/back_end.html" />
-  </url>
-  <url>
-    <loc>https://najisabha.github.io/en/back_end.html</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://najisabha.github.io/back_end.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://najisabha.github.io/en/back_end.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://najisabha.github.io/back_end.html?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://najisabha.github.io/back_end.html" />
   </url>
   <url>
     <loc>https://najisabha.github.io/Full_Stack_PHP.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://najisabha.github.io/Full_Stack_PHP.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://najisabha.github.io/en/Full_Stack_PHP.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://najisabha.github.io/Full_Stack_PHP.html" />
-  </url>
-  <url>
-    <loc>https://najisabha.github.io/en/Full_Stack_PHP.html</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://najisabha.github.io/Full_Stack_PHP.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://najisabha.github.io/en/Full_Stack_PHP.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://najisabha.github.io/Full_Stack_PHP.html?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://najisabha.github.io/Full_Stack_PHP.html" />
   </url>
   <url>
     <loc>https://najisabha.github.io/other_projects.html</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://najisabha.github.io/other_projects.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://najisabha.github.io/en/other_projects.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://najisabha.github.io/other_projects.html" />
-  </url>
-  <url>
-    <loc>https://najisabha.github.io/en/other_projects.html</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://najisabha.github.io/other_projects.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://najisabha.github.io/en/other_projects.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://najisabha.github.io/other_projects.html?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://najisabha.github.io/other_projects.html" />
   </url>
 </urlset>

@@ -9,7 +9,7 @@
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
     <link rel="canonical" href="https://najisabha.github.io/" />
     <link rel="alternate" hreflang="ar" href="https://najisabha.github.io/" />
-    <link rel="alternate" hreflang="en" href="https://najisabha.github.io/en/" />
+    <link rel="alternate" hreflang="en" href="https://najisabha.github.io/?lang=en" />
     <link rel="alternate" hreflang="x-default" href="https://najisabha.github.io/" />
     <meta property="og:type" content="profile" />
     <meta property="og:site_name" content="ناجي عمار صبحة | Naji Sabha" />
@@ -21,76 +21,7 @@
     <meta property="og:image:alt" content="صورة ناجي عمار صبحة" />
     <meta name="twitter:card" content="summary" />
     <meta name="theme-color" content="#0575e6" />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "ProfilePage",
-        "@id": "https://najisabha.github.io/#webpage",
-        "url": "https://najisabha.github.io/",
-        "name": "ناجي عمار صبحة (Naji Sabha) | مطور ويب ومدرب برمجة",
-        "description": "الموقع الرسمي لناجي عمار صبحة (Naji Sabha)، مطور ويب ومدرب برمجة من عنبتا، طولكرم، فلسطين. تعرّف على خبرته ومؤهلاته ومشاريعه وطرق التواصل معه.",
-        "inLanguage": "ar-PS",
-        "isPartOf": {
-          "@type": "WebSite",
-          "@id": "https://najisabha.github.io/#website",
-          "name": "ناجي عمار صبحة | Naji Sabha",
-          "url": "https://najisabha.github.io/",
-          "inLanguage": "ar-PS"
-        },
-        "mainEntity": {
-          "@type": "Person",
-          "@id": "https://najisabha.github.io/#person",
-          "name": "ناجي عمار صبحة",
-          "alternateName": [
-            "ناجي صبحة",
-            "Naji Sabha"
-          ],
-          "url": "https://najisabha.github.io/",
-          "image": "https://najisabha.github.io/img/profile/avatar.jpg",
-          "description": "ناجي عمار صبحة (Naji Sabha)، مطور ويب ومدرب برمجة من عنبتا، طولكرم، فلسطين. يعمل في تطوير الويب لدى شركة شغف للتسويق، ودرّب البرمجة في معهد جلاكسي ومركز واصل.",
-          "jobTitle": [
-            "مطور ويب",
-            "مدرب برمجة"
-          ],
-          "homeLocation": {
-            "@type": "Place",
-            "name": "عنبتا، طولكرم، فلسطين"
-          },
-          "worksFor": {
-            "@type": "Organization",
-            "name": "شركة شغف للتسويق"
-          },
-          "alumniOf": {
-            "@type": "CollegeOrUniversity",
-            "name": "جامعة القدس المفتوحة",
-            "alternateName": "Al-Quds Open University"
-          },
-          "knowsLanguage": [
-            "ar",
-            "en"
-          ],
-          "knowsAbout": [
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "React",
-            "Next.js",
-            "Node.js",
-            "Express",
-            "PHP",
-            "Laravel",
-            "MySQL",
-            "React Native"
-          ],
-          "sameAs": [
-            "https://github.com/Najisabha",
-            "https://www.instagram.com/naji_sabha/",
-            "https://www.youtube.com/@najisabha6451"
-          ]
-        }
-      }
-    </script>
-    <link rel="icon" href="img/profile/avatar.png" type="image/png" />
+<link rel="icon" href="img/profile/avatar.jpg" type="image/jpg" />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css"
@@ -109,6 +40,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="Css/Home.css" />
+      <script defer src="js/i18n.js"></script>
   </head>
   <body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="90">
     <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
@@ -131,12 +63,12 @@
         >
           <ul class="navbar-nav mb-2 mb-lg-0">
             <li class="nav-item"><a class="nav-link active" href="#header">عني</a></li>
-            <li class="nav-item"><a class="nav-link" href="#licence">الشهادات</a></li>
+            <li class="nav-item"><a class="nav-link" href="#licence">المسار</a></li>
             <li class="nav-item"><a class="nav-link" href="#skills">المهارات</a></li>
             <li class="nav-item"><a class="nav-link" href="#gallery">أعمالي</a></li>
             <li class="nav-item"><a class="nav-link" href="#testimonials">آراء العملاء</a></li>
             <li class="nav-item"><a class="nav-link nav-cta" href="#contact-info">تواصل معي</a></li>
-            <li class="nav-item"><a class="nav-link" href="en/" hreflang="en" lang="en">English</a></li>
+            <li class="nav-item"><a class="nav-link" href="?lang=en" data-language-switch>English</a></li>
           </ul>
         </div>
       </div>
@@ -208,6 +140,16 @@
                     <i class="fa-brands fa-github"></i>
                   </a>
                 </li>
+                <li>
+                  <a
+                    href="https://www.linkedin.com/in/naji-sabha-7346b41b7/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                  >
+                    <i class="fa-brands fa-linkedin-in"></i>
+                  </a>
+                </li>
               </ul>
             </div>
           </div>
@@ -219,9 +161,9 @@
       <section class="licence section-pad" id="licence">
         <div class="container">
           <div class="section-head text-center">
-            <span class="section-eyebrow">المسار</span>
-            <h2>الشهادات والمؤهلات</h2>
-            <p>محطات أساسية في الدراسة والعمل والتدريب</p>
+            <span class="section-eyebrow">الدراسة والخبرة</span>
+            <h2>المسار المهني والأكاديمي</h2>
+            <p>محطات أساسية في الدراسة والعمل والتدريب مرتبة زمنيًا</p>
           </div>
           <ul class="timeline">
             <li>
@@ -336,7 +278,7 @@
           <div class="section-head text-center">
             <span class="section-eyebrow">المعرض</span>
             <h2>الأعمال السابقة</h2>
-            <p>37 مشروعًا على GitHub، ضمن تصنيفات المعرض</p>
+            <p>تصفّح المشاريع حسب مجال العمل والتقنيات المستخدمة</p>
           </div>
           <div class="gallery-work text-center" role="group" aria-label="تصفية تصنيفات المشاريع">
             <input type="radio" name="gallery-category" id="gallery-all" class="visually-hidden" value="all" checked />
@@ -403,7 +345,7 @@
             <p>شراكات عمل وتدريب حقيقية</p>
           </div>
           <div class="slider">
-            <div id="Carousel" class="carousel slide" data-bs-ride="carousel">
+            <div id="Carousel" class="carousel slide">
               <div class="carousel-indicators">
                 <button type="button" data-bs-target="#Carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="شريحة 1"></button>
                 <button type="button" data-bs-target="#Carousel" data-bs-slide-to="1" aria-label="شريحة 2"></button>
@@ -411,7 +353,7 @@
               <div class="carousel-inner">
                 <div class="carousel-item active">
                   <article class="testimonial-card">
-                    <img src="img/testimonials/shaghaf.png" class="rounded-circle" loading="lazy" decoding="async" alt="شركة شغف" />
+                    <img src="img/testimonials/shaghaf.png" class="rounded-circle" width="88" height="88" loading="lazy" decoding="async" alt="شركة شغف" />
                     <h3>
                       شركة شغف
                       <span>تسويق وإدارة الحسابات الرقمية</span>
@@ -424,7 +366,7 @@
                 </div>
                 <div class="carousel-item">
                   <article class="testimonial-card">
-                    <img src="img/testimonials/galaxy.png" class="rounded-circle" loading="lazy" decoding="async" alt="شركة جلاكسي" />
+                    <img src="img/testimonials/galaxy.png" class="rounded-circle" width="88" height="88" loading="lazy" decoding="async" alt="شركة جلاكسي" />
                     <h3>
                       معهد جلاكسي
                       <span>تدريب وتعليم</span>
@@ -502,6 +444,9 @@
                     </a>
                     <a href="https://github.com/Najisabha" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                       <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/naji-sabha-7346b41b7/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                      <i class="fa-brands fa-linkedin-in"></i>
                     </a>
                   </div>
                 </aside>

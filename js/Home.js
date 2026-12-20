@@ -7,6 +7,13 @@ function updateNavbar() {
 window.addEventListener("scroll", updateNavbar, { passive: true });
 updateNavbar();
 
+const navMenu = document.getElementById("navbarSupportedContent");
+navMenu.addEventListener("click", function (event) {
+  if (event.target.closest("a") && navMenu.classList.contains("show")) {
+    bootstrap.Collapse.getOrCreateInstance(navMenu).hide();
+  }
+});
+
 const gallery = document.querySelector(".gallery-work");
 const galleryCards = gallery.querySelectorAll("[data-category]");
 

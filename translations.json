@@ -1,0 +1,880 @@
+{
+  "index": {
+    "title": "Naji Ammar Sabha | Web Developer and Programming Trainer",
+    "texts": [
+      "Naji Sabha",
+      "About",
+      "Experience",
+      "Skills",
+      "Projects",
+      "Testimonials",
+      "Contact Me",
+      "العربية",
+      "Front End Developer",
+      "Naji Ammar Sabha",
+      "Front end developer and programming trainer from Anabta, Tulkarm, Palestine, with more than two years of experience building modern web interfaces.",
+      "Download Résumé",
+      "Contact Me",
+      "Education & experience",
+      "Professional and academic journey",
+      "Key milestones in education, work, and training, in chronological order",
+      " 2023",
+      "Tulkarm Industrial Secondary School Graduate",
+      "Graduated with a specialization in welding and metal forming and a secondary-school average of 74.5.",
+      " 2026",
+      "Bachelor’s Graduate, Al-Quds Open University",
+      "Computer Information Systems, with an average of 80.",
+      "2024–Present",
+      "Programming Trainer",
+      "I taught programming courses at Galaxy Institute and Wasel Center in Anabta.",
+      "2024–Present",
+      "Web Developer",
+      "I currently work as a web developer at Shagaf Marketing.",
+      "Technical Experience",
+      "Skills",
+      "Tools and technologies I use to build interfaces and systems",
+      "97%",
+      "HTML",
+      "88%",
+      "CSS",
+      "70%",
+      "SASS",
+      "95%",
+      "Bootstrap",
+      "88%",
+      "Tailwind CSS",
+      "70%",
+      "JavaScript",
+      "80%",
+      "React",
+      "75%",
+      "Next.js",
+      "85%",
+      "C++",
+      "80%",
+      "PHP",
+      "82%",
+      "Laravel",
+      "90%",
+      "MySQL",
+      "78%",
+      "MongoDB",
+      "85%",
+      "Python",
+      "50%",
+      "Assembly",
+      "Portfolio",
+      "Previous Work",
+      "Browse projects by field and the technologies used",
+      "All",
+      "Front End",
+      "Back End",
+      "Full Stack",
+      "Other Projects",
+      "Front End",
+      "Front End",
+      "HTML · React · Next.js · React and Node.js · React Native",
+      "29 projects",
+      "Back End",
+      "Back End",
+      "PHP · Next.js · React and Node.js · React Native",
+      "10 projects",
+      "Full Stack",
+      "Full Stack",
+      "Laravel · Next.js · React and Node.js · React Native",
+      "11 projects",
+      "Other Projects",
+      "Other Projects",
+      "1 project",
+      "Trust",
+      "What Clients Say",
+      "Real work and training partnerships",
+      "Shagaf Marketing",
+      "Marketing and digital account management",
+      "Professional collaboration on web interfaces, with requirements delivered quickly and to a high standard.",
+      "Galaxy Institute",
+      "Education and training",
+      "Clear, practical teaching helped trainees understand and apply programming fundamentals.",
+      "Previous",
+      "Next",
+      "Get in Touch",
+      "Contact Me",
+      "Tell me about your project and I’ll get back to you as soon as I can.",
+      "Your Name",
+      "Your Email",
+      "Your Message",
+      "Send Message",
+      "Contact Information",
+      "\n                    nageammar628@gmail.com\n                  ",
+      "\n                    +970 598 134 332\n                  ",
+      "© Naji Sabha. All rights reserved."
+    ],
+    "attributes": [
+      {
+        "element": 5,
+        "values": {
+          "content": "Naji Sabha is a web developer and programming trainer from Anabta, Tulkarm, Palestine. Explore his background, GitHub projects, and contact details."
+        }
+      },
+      {
+        "element": 13,
+        "values": {
+          "content": "Naji Sabha"
+        }
+      },
+      {
+        "element": 14,
+        "values": {
+          "content": "en_US"
+        }
+      },
+      {
+        "element": 16,
+        "values": {
+          "content": "Naji Ammar Sabha | Web Developer and Programming Trainer"
+        }
+      },
+      {
+        "element": 17,
+        "values": {
+          "content": "Naji Sabha is a web developer and programming trainer from Anabta, Tulkarm, Palestine. Explore his background, GitHub projects, and contact details."
+        }
+      },
+      {
+        "element": 34,
+        "values": {
+          "aria-label": "Toggle navigation"
+        }
+      },
+      {
+        "element": 59,
+        "values": {
+          "alt": "Naji Ammar Sabha"
+        }
+      },
+      {
+        "element": 83,
+        "values": {
+          "aria-label": "LinkedIn"
+        }
+      },
+      {
+        "element": 186,
+        "values": {
+          "aria-label": "Filter project categories"
+        }
+      },
+      {
+        "element": 234,
+        "values": {
+          "aria-label": "Slide 1"
+        }
+      },
+      {
+        "element": 235,
+        "values": {
+          "aria-label": "Slide 2"
+        }
+      },
+      {
+        "element": 239,
+        "values": {
+          "alt": "Shagaf Marketing"
+        }
+      },
+      {
+        "element": 245,
+        "values": {
+          "alt": "Galaxy Institute"
+        }
+      },
+      {
+        "element": 268,
+        "values": {
+          "placeholder": "Enter your name"
+        }
+      },
+      {
+        "element": 274,
+        "values": {
+          "placeholder": "How can I help?"
+        }
+      },
+      {
+        "element": 292,
+        "values": {
+          "aria-label": "LinkedIn"
+        }
+      }
+    ]
+  },
+  "front_end": {
+    "title": "Front End Projects | Naji Sabha",
+    "texts": [
+      "Naji Sabha",
+      "Home",
+      "Front End",
+      "Back End",
+      "Full Stack",
+      "Other Technologies",
+      "العربية",
+      "User Interfaces",
+      "Front End Projects",
+      "Websites and landing pages I designed and built with modern web technologies, with a focus on responsive design and usability.",
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "SASS",
+      "Responsive",
+      "Browse Projects",
+      "Contact Me",
+      "React",
+      "Next.js",
+      "React and Node.js",
+      "React Native",
+      "Front End",
+      "Web interfaces built with HTML, CSS, and JavaScript",
+      "18 projects",
+      "PalGive",
+      "A charity website that showcases initiatives and makes it easy to donate and support them.",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "View Project",
+      "Repository on GitHub",
+      "saferne",
+      "A travel platform showcasing destinations and trips.",
+      "HTML",
+      "Sass",
+      "JavaScript",
+      "Bootstrap",
+      "Webpack",
+      "View Project",
+      "Repository on GitHub",
+      "omnifood",
+      "A food service website with a modern, easy-to-use interface.",
+      "HTML",
+      "CSS",
+      "View Project",
+      "Repository on GitHub",
+      "ELIAS",
+      "A mobile-optimized showcase for a perfume company.",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "View Project",
+      "Private repository",
+      "Ecommerce",
+      "An online storefront designed to make browsing and buying straightforward.",
+      "HTML",
+      "Sass",
+      "JavaScript",
+      "Bootstrap",
+      "Webpack",
+      "View Project",
+      "Repository on GitHub",
+      "News-website",
+      "A news website with clearly organized sections and headlines.",
+      "HTML",
+      "Sass",
+      "JavaScript",
+      "View Project",
+      "Repository on GitHub",
+      "Company-page",
+      "A company page showcasing its services and visual identity.",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Bootstrap",
+      "View Project",
+      "Repository on GitHub",
+      "Personal-page",
+      "A personal website for a professional profile and contact links.",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Bootstrap",
+      "View Project",
+      "Repository on GitHub",
+      "youtuby",
+      "A YouTube-inspired interface for browsing videos and menus.",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Bootstrap",
+      "View Project",
+      "Repository on GitHub",
+      "Mobile-page",
+      "A clear, conversion-focused landing page for a mobile product.",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "View Project",
+      "Repository on GitHub",
+      "Product-page",
+      "A product marketing page highlighting features and prompting visitors to act.",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Bootstrap",
+      "View Project",
+      "Repository on GitHub",
+      "Page-Coming-Soon",
+      "An elegant coming-soon page for an upcoming launch, with a clear visual identity.",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "View Project",
+      "Repository on GitHub",
+      "Company",
+      "A company website presenting its vision and services.",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Bootstrap",
+      "Webpack",
+      "View Project",
+      "Repository on GitHub",
+      "First-CV",
+      "My first project, a simple digital résumé.",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "View Project",
+      "Repository on GitHub",
+      "CDI-Academy",
+      "An introductory website for a programming training team at the start of its professional journey.",
+      "HTML",
+      "CSS",
+      "View Project",
+      "Repository on GitHub",
+      "Shagafm",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Formspree",
+      "View Project",
+      "Repository on GitHub",
+      "Najisabha.github.io",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Bootstrap",
+      "View Project",
+      "Repository on GitHub",
+      "naji",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Private repository",
+      "React",
+      "Web interfaces built with React and TypeScript",
+      "4 projects",
+      "hamode.ps",
+      "React",
+      "TypeScript",
+      "Vite",
+      "View Project",
+      "Private repository",
+      "to-do-list",
+      "React",
+      "TypeScript",
+      "Vite",
+      "Repository on GitHub",
+      "Weather-App-DashBoard",
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Repository on GitHub",
+      "react-routing",
+      "React",
+      "React Router",
+      "TypeScript",
+      "Vite",
+      "Private repository",
+      "Next.js",
+      "Web applications built with Next.js",
+      "2 projects",
+      "oopsskin.ps",
+      "Next.js",
+      "TypeScript",
+      "MongoDB",
+      "View Project",
+      "Private repository",
+      "xobeauty.store",
+      "Next.js",
+      "TypeScript",
+      "MongoDB",
+      "View Project",
+      "Private repository",
+      "React and Node.js",
+      "Full-stack applications with React interfaces and Express servers",
+      "3 projects",
+      "almadena",
+      "React",
+      "TypeScript",
+      "Express",
+      "PostgreSQL",
+      "View Project",
+      "Repository on GitHub",
+      "halaqe",
+      "React",
+      "Express",
+      "PostgreSQL",
+      "View Project",
+      "Private repository",
+      "Maswada-AI",
+      "React",
+      "TypeScript",
+      "Express",
+      "SQLite",
+      "OpenAI API",
+      "Repository on GitHub",
+      "React Native",
+      "Mobile applications built with React Native and Expo",
+      "2 projects",
+      "is_Doctor_app",
+      "React Native",
+      "Expo",
+      "Express",
+      "PostgreSQL",
+      "Repository on GitHub",
+      "tulkarm-map",
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "Express",
+      "PostgreSQL",
+      "Repository on GitHub",
+      "© Naji Sabha. All rights reserved. |",
+      "Back to Home"
+    ],
+    "attributes": [
+      {
+        "element": 5,
+        "values": {
+          "content": "Explore front end projects by Naji Sabha, including responsive websites and applications built with HTML, JavaScript, React, Next.js, and React Native."
+        }
+      },
+      {
+        "element": 13,
+        "values": {
+          "content": "Naji Sabha"
+        }
+      },
+      {
+        "element": 14,
+        "values": {
+          "content": "en_US"
+        }
+      },
+      {
+        "element": 16,
+        "values": {
+          "content": "Front End Projects | Naji Sabha"
+        }
+      },
+      {
+        "element": 17,
+        "values": {
+          "content": "Explore front end projects by Naji Sabha, including responsive websites and applications built with HTML, JavaScript, React, Next.js, and React Native."
+        }
+      },
+      {
+        "element": 34,
+        "values": {
+          "alt": "Naji Sabha"
+        }
+      }
+    ]
+  },
+  "back_end": {
+    "title": "Back End Projects | Naji Sabha",
+    "texts": [
+      "Naji Sabha",
+      "Home",
+      "Front End",
+      "Back End",
+      "Full Stack",
+      "Other Technologies",
+      "العربية",
+      "Servers and Databases",
+      "PHP and Back End Projects",
+      "I build back-end system logic, including databases, APIs, and authentication, with a focus on security, performance, and scalability.",
+      "PHP",
+      "MySQL",
+      "REST API",
+      "Auth",
+      "C++",
+      "Python",
+      "Browse Projects",
+      "Discuss a Project",
+      "Next.js",
+      "React and Node.js",
+      "React Native",
+      "PHP and Back End",
+      "PHP and database projects and exercises",
+      "3 projects",
+      "Altazaj",
+      "PHP",
+      "SQL",
+      "View Project",
+      "Repository on GitHub",
+      "AL_Qasabh_Database",
+      "PHP",
+      "CSS",
+      "Repository on GitHub",
+      "Web12",
+      "PHP",
+      "Repository on GitHub",
+      "Next.js",
+      "Web applications built with Next.js",
+      "2 projects",
+      "oopsskin.ps",
+      "Next.js",
+      "TypeScript",
+      "MongoDB",
+      "View Project",
+      "Private repository",
+      "xobeauty.store",
+      "Next.js",
+      "TypeScript",
+      "MongoDB",
+      "View Project",
+      "Private repository",
+      "React and Node.js",
+      "Full-stack applications with React interfaces and Express servers",
+      "3 projects",
+      "almadena",
+      "React",
+      "TypeScript",
+      "Express",
+      "PostgreSQL",
+      "View Project",
+      "Repository on GitHub",
+      "halaqe",
+      "React",
+      "Express",
+      "PostgreSQL",
+      "View Project",
+      "Private repository",
+      "Maswada-AI",
+      "React",
+      "TypeScript",
+      "Express",
+      "SQLite",
+      "OpenAI API",
+      "Repository on GitHub",
+      "React Native",
+      "Mobile applications built with React Native and Expo",
+      "2 projects",
+      "is_Doctor_app",
+      "React Native",
+      "Expo",
+      "Express",
+      "PostgreSQL",
+      "Repository on GitHub",
+      "tulkarm-map",
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "Express",
+      "PostgreSQL",
+      "Repository on GitHub",
+      "Back End Services",
+      "Back-end services ready to integrate with a front end",
+      "Databases",
+      "MySQL table design, data relationships, and efficient, secure queries.",
+      "APIs",
+      "REST APIs that connect the front end to the server.",
+      "Security and Authentication",
+      "Sign-in, session management, and protection against common web vulnerabilities.",
+      "PHP Backend",
+      "Business logic, request handling, and integration with databases and files.",
+      "System Architecture",
+      "Clear code organization that simplifies maintenance and adding features.",
+      "Integration",
+      "Connecting external services, forms, and dashboards to back-end systems.",
+      "© Naji Sabha. All rights reserved. |",
+      "Back to Home"
+    ],
+    "attributes": [
+      {
+        "element": 5,
+        "values": {
+          "content": "Explore back end projects by Naji Sabha, including PHP, Node.js, Express, Next.js, databases, and APIs."
+        }
+      },
+      {
+        "element": 13,
+        "values": {
+          "content": "Naji Sabha"
+        }
+      },
+      {
+        "element": 14,
+        "values": {
+          "content": "en_US"
+        }
+      },
+      {
+        "element": 16,
+        "values": {
+          "content": "Back End Projects | Naji Sabha"
+        }
+      },
+      {
+        "element": 17,
+        "values": {
+          "content": "Explore back end projects by Naji Sabha, including PHP, Node.js, Express, Next.js, databases, and APIs."
+        }
+      },
+      {
+        "element": 34,
+        "values": {
+          "alt": "Naji Sabha"
+        }
+      }
+    ]
+  },
+  "full_stack": {
+    "title": "Full Stack Projects | Naji Sabha",
+    "texts": [
+      "Naji Sabha",
+      "Home",
+      "Front End",
+      "Back End",
+      "Full Stack",
+      "Other Technologies",
+      "العربية",
+      " PHP & Laravel",
+      "Full Stack Projects",
+      "I develop complete web applications that combine a modern user interface with robust back-end logic using PHP, Laravel, and MySQL, from idea to launch.",
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Blade",
+      "Bootstrap",
+      "JavaScript",
+      "Browse Projects",
+      "Start Your Project",
+      "Next.js",
+      "React and Node.js",
+      "React Native",
+      "PHP and Laravel",
+      "Full-stack web applications built with Laravel",
+      "4 projects",
+      "electropalestine.com",
+      "Laravel",
+      "PHP",
+      "Blade",
+      "View Project",
+      "Repository on GitHub",
+      "linktree",
+      "Laravel",
+      "PHP",
+      "Blade",
+      "Tailwind CSS",
+      "Repository on GitHub",
+      "Language-cards",
+      "Laravel",
+      "PHP",
+      "Blade",
+      "Vite",
+      "View Project",
+      "Private repository",
+      "outside-the-subject",
+      "Laravel",
+      "PHP",
+      "Blade",
+      "View Project",
+      "Private repository",
+      "Next.js",
+      "Web applications built with Next.js",
+      "2 projects",
+      "oopsskin.ps",
+      "Next.js",
+      "TypeScript",
+      "MongoDB",
+      "View Project",
+      "Private repository",
+      "xobeauty.store",
+      "Next.js",
+      "TypeScript",
+      "MongoDB",
+      "View Project",
+      "Private repository",
+      "React and Node.js",
+      "Full-stack applications with React interfaces and Express servers",
+      "3 projects",
+      "almadena",
+      "React",
+      "TypeScript",
+      "Express",
+      "PostgreSQL",
+      "View Project",
+      "Repository on GitHub",
+      "halaqe",
+      "React",
+      "Express",
+      "PostgreSQL",
+      "View Project",
+      "Private repository",
+      "Maswada-AI",
+      "React",
+      "TypeScript",
+      "Express",
+      "SQLite",
+      "OpenAI API",
+      "Repository on GitHub",
+      "React Native",
+      "Mobile applications built with React Native and Expo",
+      "2 projects",
+      "is_Doctor_app",
+      "React Native",
+      "Expo",
+      "Express",
+      "PostgreSQL",
+      "Repository on GitHub",
+      "tulkarm-map",
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "Express",
+      "PostgreSQL",
+      "Repository on GitHub",
+      "Full Stack Development",
+      "From interface design to the database in one project",
+      "Front End",
+      "Responsive interfaces built with HTML, CSS, and JavaScript for a smooth user experience.",
+      "Laravel Framework",
+      "Structured applications with routing, controllers, models, and Blade templates.",
+      "Databases",
+      "Data modeling, migrations, and relationships for real applications.",
+      "Dashboards and Permissions",
+      "Sign-in systems, user roles, and content management dashboards.",
+      "Business Applications",
+      "Stores, booking systems, and dashboards connecting customers with internal operations.",
+      "Deployment and Maintenance",
+      "Deployment, environment configuration, and improvements after launch.",
+      "© Naji Sabha. All rights reserved. |",
+      "Back to Home"
+    ],
+    "attributes": [
+      {
+        "element": 5,
+        "values": {
+          "content": "Explore web and mobile projects by Naji Sabha built with Laravel, Next.js, React with Node.js, and React Native."
+        }
+      },
+      {
+        "element": 13,
+        "values": {
+          "content": "Naji Sabha"
+        }
+      },
+      {
+        "element": 14,
+        "values": {
+          "content": "en_US"
+        }
+      },
+      {
+        "element": 16,
+        "values": {
+          "content": "Full Stack Projects | Naji Sabha"
+        }
+      },
+      {
+        "element": 17,
+        "values": {
+          "content": "Explore web and mobile projects by Naji Sabha built with Laravel, Next.js, React with Node.js, and React Native."
+        }
+      },
+      {
+        "element": 34,
+        "values": {
+          "alt": "Naji Sabha"
+        }
+      }
+    ]
+  },
+  "other_projects": {
+    "title": "Project Technologies | Naji Sabha",
+    "texts": [
+      "Naji Sabha",
+      "Home",
+      "Front End",
+      "Back End",
+      "Full Stack",
+      "Other Technologies",
+      "العربية",
+      "Projects Using Other Technologies",
+      "Browse Categories",
+      "Other Projects",
+      "Technologies by Category",
+      "Front End",
+      "React",
+      "Next.js",
+      "React and Node.js",
+      "React Native",
+      "Back End",
+      "Next.js",
+      "React and Node.js",
+      "React Native",
+      "Full Stack",
+      "Next.js",
+      "React and Node.js",
+      "React Native",
+      "Other Projects",
+      "Repositories with too few files to identify a framework",
+      "1 project",
+      "similar-to-WhatsApp",
+      "The repository contains only an npm lockfile.",
+      "npm",
+      "Repository on GitHub",
+      "© Naji Sabha. All rights reserved. |",
+      "Back to Home"
+    ],
+    "attributes": [
+      {
+        "element": 5,
+        "values": {
+          "content": "Browse Naji Sabha’s React, Next.js, Node.js, and React Native projects by front end, back end, or full stack."
+        }
+      },
+      {
+        "element": 13,
+        "values": {
+          "content": "Naji Sabha"
+        }
+      },
+      {
+        "element": 14,
+        "values": {
+          "content": "en_US"
+        }
+      },
+      {
+        "element": 16,
+        "values": {
+          "content": "Project Technologies | Naji Sabha"
+        }
+      },
+      {
+        "element": 17,
+        "values": {
+          "content": "Browse Naji Sabha’s React, Next.js, Node.js, and React Native projects by front end, back end, or full stack."
+        }
+      },
+      {
+        "element": 34,
+        "values": {
+          "alt": "Naji Sabha"
+        }
+      }
+    ]
+  }
+}

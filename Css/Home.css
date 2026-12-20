@@ -136,7 +136,7 @@ nav.navbar.noTransparent {
   background-size: cover;
   background-position: center;
   transform: scale(1.04);
-  animation: heroZoom 18s ease-in-out infinite alternate;
+  /* Keep the hero still to reduce continuous work on mobile devices. */
 }
 
 .hero-veil {
@@ -273,15 +273,6 @@ nav.navbar.noTransparent {
   color: #fff;
   border-color: var(--accent);
   transform: translateY(-3px);
-}
-
-@keyframes heroZoom {
-  from {
-    transform: scale(1.02);
-  }
-  to {
-    transform: scale(1.08);
-  }
 }
 
 /* ========== TIMELINE ========== */
@@ -474,6 +465,21 @@ nav.navbar.noTransparent {
   .skillbox .circle span {
     font-size: 1.3rem;
     transform: translate(-50%, -40%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
   }
 }
 
